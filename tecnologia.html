@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tecnologia | Eventos Escolares do Gori</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html">Eventos Escolares <span>do Gori</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navegacao" hidden>Menu</button>
+      <nav id="navegacao" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="proposta.html">Proposta</a></li>
+          <li><a href="telas.html">Telas</a></li>
+          <li><a href="demonstracao.html">Demonstração</a></li>
+          <li><a href="tecnologia.html" aria-current="page">Tecnologia</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+<div class="wrap page">
+<header class="page-intro"><h1>Como protegemos a última vaga</h1><p>Dois celulares podem mostrar uma vaga disponível ao mesmo tempo. Por isso, o sistema confere a capacidade no servidor quando recebe a inscrição. A contagem e a gravação acontecem na mesma transação do banco.</p></header>
+<section class="decisions"><h2>Decisões de implementação</h2><dl>
+<div><dt>Inscrição sem conta de aluno</dt><dd>O participante pode se inscrever com nome, e-mail e turma. O acesso ao painel da coordenação exige autenticação.</dd></div>
+<div><dt>Validação de duplicidade e restrição de unicidade no banco</dt><dd>A mesma pessoa identificada pelo e-mail não ocupa duas vagas no mesmo evento.</dd></div>
+<div><dt>Validação de data e status no servidor</dt><dd>Um evento encerrado ou passado deixa de aceitar inscrições.</dd></div>
+<div><dt>Páginas EJS geradas pelo Express</dt><dd>O servidor devolve HTML pronto e os formulários principais funcionam mesmo sem JavaScript.</dd></div>
+<div><dt>SQL concentrado nos repositórios</dt><dd>As rotas tratam as requisições e reutilizam o código que consulta ou atualiza o banco.</dd></div>
+<div><dt>SQLite local e Turso na hospedagem</dt><dd>O grupo pode desenvolver com um arquivo local e manter os dados da aplicação publicada em um banco remoto.</dd></div>
+</dl></section>
+<section class="callout"><h2>O caminho de uma inscrição</h2>
+<p>O navegador envia o formulário. Uma rota do Express recebe o pedido. A camada de acesso a dados verifica e grava a inscrição. O servidor devolve uma página com o resultado.</p>
+<p>O sistema de eventos usa Node.js, Express, EJS e banco de dados. Este portfólio funciona com arquivos estáticos.</p>
+<div class="next"><a class="button primary" href="https://github.com/KaioSilva14/Projeto-Integrador-2-TDS">Examinar o código no GitHub</a></div></section>
+</div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-layout">
+      <div><strong>Eventos Escolares do Gori</strong><p>Grupo 7 · Colégio Estadual José Luiz Gori</p><p>Mandaguari, PR</p></div>
+      <nav aria-label="Links do projeto"><a href="https://projeto-integrador-2-tds.vercel.app/">Sistema de eventos</a> <a href="https://github.com/KaioSilva14/Projeto-Integrador-2-TDS">GitHub</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
